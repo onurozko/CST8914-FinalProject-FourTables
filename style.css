@@ -72,4 +72,10 @@ article p { margin:.5rem 0 1rem; }
 #order-form { background:white; border:1px solid #b0a590; border-radius:1rem; padding:clamp(1rem,4vw,2rem); max-width:38rem; }
 footer { margin-top:2rem; }
 @media(max-width:480px) { nav a { padding:.5rem .7rem; } .hero { gap:1rem; } }
+img.flag {
+    width: 32px;
+    height: 24px;
+    object-fit: contain;
+    display: block;
+}
 
