@@ -10,7 +10,7 @@ Open `index.html` in a modern browser with JavaScript enabled. Alternatively, ru
 
 ```sh
 python -m http.server 8000
-```
+```  
 
 No framework, installation or backend is required. Use sample information in the order form; the JavaScript handles orders locally and does not send or save them.
 
