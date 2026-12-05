@@ -7,7 +7,7 @@ const dishes = [
     },
     {
         name: 'Adana Kebap',
-        country: 'Turkiye',
+        country: 'Turkiye',    
         description: 'Spiced minced lamb grilled on skewers.'
     },
     {
