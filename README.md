@@ -45,4 +45,4 @@ GitHub Pages serves the site from the `main` branch, `/ (root)`. Keep the `image
 
 The food illustration is an original AI-assisted decorative SVG. Country flag SVGs are sourced from [FlagCDN](https://flagcdn.com/) and are stored locally. The images are decorative because the associated information is provided in nearby text.
 
-Generative AI assisted with the website's design, implementation and code review. The team must perform and verify the required accessibility tests and explain the results during the live demonstration.
+Generative AI assisted with the website's design, implementation, and bug fixing.
