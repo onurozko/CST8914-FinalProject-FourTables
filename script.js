@@ -83,7 +83,7 @@ showView(false);
 // Skip to content without changing the current route.
 document.querySelector('.skip').addEventListener('click', event => {
     event.preventDefault();
-    document.getElementById('main').focus();
+    document.querySelector('main section:not([hidden]) h1').focus();
 });
 
 // FAQ accordion: native buttons provide Enter and Space support.

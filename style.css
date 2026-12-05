@@ -133,7 +133,7 @@ button:hover, .button:hover {
     background: #14291f;
 }
 
-:focus-visible, h1:focus, main:focus {
+:focus-visible, h1:focus {
     outline: 3px solid var(--focus);
     outline-offset: 3px;
 }
