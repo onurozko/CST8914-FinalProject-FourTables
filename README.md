@@ -4,6 +4,14 @@ CST8914 Accessible by Design final project. Four Tables is a fictional restauran
 
 **Live site:** https://onurozko.github.io/CST8914-FinalProject-FourTables/
 
+## Group Members
+
+- Kaveh Kheirabadi
+- Dhruvansh Zala
+- Tahir Onur Ozkoral
+- Henok Mesfun Abraha
+- Banoth Aryan
+
 ## Run locally
 
 Open `index.html` in a modern browser with JavaScript enabled. Alternatively, run the following command from the project folder and visit `http://localhost:8000`:
